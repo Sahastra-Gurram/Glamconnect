@@ -1,0 +1,15 @@
+{
+  "name": "GlamConnect",
+  "short_name": "GlamConnect",
+  "start_url": "/GlamConnect/src/WAD/CBP/home.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff69b4",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "736x736",
+      "type": "image/png"
+    }
+  ]
+}
